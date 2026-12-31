@@ -95,7 +95,7 @@ esp_err_t hw_lcd_init_mipi(
     esp_lcd_dpi_panel_config_t dpi_config = {
         .virtual_channel = 0,
         .dpi_clk_src = MIPI_DSI_DPI_CLK_SRC_DEFAULT,
-        .dpi_clock_freq_mhz = 64,
+        .dpi_clock_freq_mhz = 63,
         .in_color_format = bits_per_pixel == 24 ?
         LCD_COLOR_FMT_RGB888 : LCD_COLOR_FMT_RGB565,
         .num_fbs = HW_LCD_FRAME_BUFFERS,
