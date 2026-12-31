@@ -1,0 +1,132 @@
+{
+  "screen": "main",
+  "w": 720,
+  "h": 1280,
+  "screen_bg": "#0B1220",
+  "font": "../fonts/DejaVuSans.ttf",
+  "default_font_size": 28,
+  "objects": [
+    {
+      "type": "container",
+      "name": "root",
+      "parent": -1,
+      "x": 0,
+      "y": 0,
+      "w": 720,
+      "h": 1280,
+      "bg_color": "#0E1729"
+    },
+    {
+      "type": "container",
+      "name": "card",
+      "parent_name": "root",
+      "x": 40,
+      "y": 64,
+      "w": 640,
+      "h": 208,
+      "bg_color": "#182746",
+      "radius": 24,
+      "border_color": "#3B5BA9",
+      "border_width": 2
+    },
+    {
+      "type": "label",
+      "parent_name": "card",
+      "x": 36,
+      "y": 36,
+      "w": 568,
+      "h": 68,
+      "text": "ESP-GSP on JD9365",
+      "font_size": 44,
+      "fg_color": "#FFFFFF"
+    },
+    {
+      "type": "label",
+      "parent_name": "card",
+      "x": 36,
+      "y": 120,
+      "w": 568,
+      "h": 52,
+      "text": "MIPI-DSI 720x1280 / CHSC5432 touch",
+      "font_size": 24,
+      "fg_color": "#9FB3D9"
+    },
+    {
+      "type": "label",
+      "parent_name": "root",
+      "x": 40,
+      "y": 336,
+      "w": 300,
+      "h": 48,
+      "text": "System load",
+      "font_size": 30,
+      "fg_color": "#C7D5F0"
+    },
+    {
+      "type": "label",
+      "parent_name": "root",
+      "name": "status",
+      "bind": "status",
+      "x": 340,
+      "y": 336,
+      "w": 340,
+      "h": 48,
+      "text": "IDLE",
+      "font_size": 30,
+      "text_align": "right",
+      "overflow": "clip",
+      "fg_color": "#7DD3FC",
+      "font_charset": " !%()+,-./0123456789:ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "type": "progress",
+      "parent_name": "root",
+      "name": "load",
+      "x": 40,
+      "y": 400,
+      "w": 640,
+      "h": 44,
+      "value": 0,
+      "bg_color": "#1E2B45",
+      "fg_color": "#38BDF8",
+      "radius": 22
+    },
+    {
+      "type": "label",
+      "parent_name": "root",
+      "x": 40,
+      "y": 520,
+      "w": 420,
+      "h": 48,
+      "text": "Power output",
+      "font_size": 30,
+      "fg_color": "#C7D5F0"
+    },
+    {
+      "type": "toggle",
+      "parent_name": "root",
+      "name": "power",
+      "x": 600,
+      "y": 512,
+      "w": 80,
+      "h": 48,
+      "checked": false,
+      "bg_color": "#3F3F46",
+      "fg_color": "#22C55E",
+      "knob_color": "#FFFFFF",
+      "callback": "power_changed"
+    },
+    {
+      "type": "label",
+      "parent_name": "root",
+      "x": 40,
+      "y": 1180,
+      "w": 640,
+      "h": 44,
+      "text": "Ahead-of-time compiled UI bundle",
+      "font_size": 22,
+      "text_align": "center",
+      "fg_color": "#5B6E90"
+    }
+  ]
+}

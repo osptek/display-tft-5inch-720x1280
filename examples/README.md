@@ -11,10 +11,9 @@ They are reference code; adjust pins, backlight, touch and other settings to you
 |---|---|---|---|---|
 | [`esp32p4-idf5-chsc5432-touch-i2c`](./esp32p4-idf5-chsc5432-touch-i2c/) | ESP32-P4 · ESP-IDF 5 | CHSC5432 | I2C | 触摸 / touch |
 | [`esp32p4-idf5-i2c-scanner`](./esp32p4-idf5-i2c-scanner/) | ESP32-P4 · ESP-IDF 5 | — | I2C | I2C 设备扫描 / I2C scanner |
-| [`esp32p4-idf5-jd9365-mipi-lvgl-port-lvgl9`](./esp32p4-idf5-jd9365-mipi-lvgl-port-lvgl9/) | ESP32-P4 · ESP-IDF 5 | JD9365 | MIPI | LVGL 9 / LVGL 9 |
 | [`esp32p4-idf5-jd9365-mipi-lvgl9`](./esp32p4-idf5-jd9365-mipi-lvgl9/) | ESP32-P4 · ESP-IDF 5 | JD9365 | MIPI | LVGL 9 / LVGL 9 |
-| [`rpi5-panel-jd9365-720x1280`](./rpi5-panel-jd9365-720x1280/) | Raspberry Pi 5 | JD9365 | — | 面板驱动 / panel driver |
+| [`esp32p4-idf5-jd9365-mipi-lvgl-port-lvgl9`](./esp32p4-idf5-jd9365-mipi-lvgl-port-lvgl9/) | ESP32-P4 · ESP-IDF 5 | JD9365 | MIPI | LVGL 9 / LVGL 9 |
+| [`esp32p4-idf6_jd9365-mipi-720x1280_esp-gsp`](./esp32p4-idf6_jd9365-mipi-720x1280_esp-gsp/) | ESP32-P4 · ESP-IDF 6 | JD9365 | MIPI | ESP_GSP / ESP_GSP |
 | [`rpi5-panel-jd9365-chsc5432-720x1280`](./rpi5-panel-jd9365-chsc5432-720x1280/) | Raspberry Pi 5 | JD9365 + CHSC5432 | — | 面板驱动、触摸 / panel driver, touch |
-| [`rpi5-touch-chsc5432`](./rpi5-touch-chsc5432/) | Raspberry Pi 5 | CHSC5432 | — | 触摸 / touch |
 
 如有问题请联系技术支持。 / Contact technical support if you have questions.

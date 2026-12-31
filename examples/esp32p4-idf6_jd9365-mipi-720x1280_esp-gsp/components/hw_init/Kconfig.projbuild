@@ -1,0 +1,39 @@
+menu "Example HW Init"
+
+    config EXAMPLE_LCD_FRAME_BUFFERS
+        int "Native LCD frame buffers"
+        range 2 3
+        default 3
+        help
+            Number of native MIPI-DSI frame buffers allocated by the JD9365
+            panel driver. Three preserves the AUTO presenter profile.
+            Two selects DOUBLE_PARTIAL in the presenter as well as allocating
+            two driver buffers; changing only the driver count is insufficient.
+
+            Two saves one 720 * 1280 * 2 bytes frame buffer in PSRAM, but can
+            increase frame-buffer waits and tail latency. Keep three when queue
+            slack is more important than RAM.
+
+    choice EXAMPLE_DISPLAY_ROTATION
+        prompt "Display rotation"
+        default EXAMPLE_DISPLAY_ROTATION_0
+        help
+            Panel-level rotation: the scene renders in its logical orientation
+            and rotates into the panel at present time. 90/270 need a scene
+            whose resolution matches the transposed panel (1280x720 for the
+            720x1280 panel); scenes/main.json is authored for 0/180 and
+            main/CMakeLists.txt rejects 90/270. ESP-GSP maps the native touch
+            samples through the same display rotation, so touch and screen
+            stay in sync.
+
+        config EXAMPLE_DISPLAY_ROTATION_0
+            bool "0"
+        config EXAMPLE_DISPLAY_ROTATION_90
+            bool "90"
+        config EXAMPLE_DISPLAY_ROTATION_180
+            bool "180"
+        config EXAMPLE_DISPLAY_ROTATION_270
+            bool "270"
+    endchoice
+
+endmenu

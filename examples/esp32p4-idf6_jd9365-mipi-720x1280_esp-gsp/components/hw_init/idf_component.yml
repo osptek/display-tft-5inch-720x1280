@@ -1,0 +1,12 @@
+dependencies:
+  idf: '>=6.0'
+  espressif/esp_display_present:
+    public: true
+    version: ^1.2.0
+  espressif/esp_lcd_jd9365:
+    version: ^2.0.2
+  espressif/esp_lcd_touch:
+    public: true
+    version: ^1
+description: ESP32-P4 MIPI-DSI JD9365 panel and CHSC5432 touch bring-up.
+version: 0.1.0
