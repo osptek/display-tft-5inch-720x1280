@@ -1,0 +1,5 @@
+dependencies:
+  ## Required IDF version
+  idf: '>=6.0'
+  espressif/esp-gsp:
+    version: ==1.12.2
